@@ -1,0 +1,105 @@
+.background-container {
+  background-color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  padding-top: 20px;
+}
+
+.head {
+  color: black;
+  font-size: 30px;
+  font-family: roboto;
+}
+
+.unorder {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  max-width: 75vw;
+}
+
+.search-container {
+  display: flex;
+  align-items: center;
+  border: 1px solid #ccc;
+  padding: 4px 8px;
+  margin-bottom: 16px;
+  border-radius: 4px;
+}
+
+.search-input {
+  flex-grow: 1;
+  border: none;
+  outline: none;
+}
+
+.search-icon {
+  width: 20px;
+  height: 20px;
+}
+
+/* Extra small devices (phones, <600px) */
+@media (max-width: 599px) {
+  .head {
+    font-size: 20px;
+    text-align: center;
+  }
+
+  .unorder {
+    max-width: 90vw;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .search-container {
+    width: 90vw;
+    flex-direction: row;
+  }
+}
+
+/* Small devices (tablets, 600px - 899px) */
+@media (min-width: 600px) and (max-width: 899px) {
+  .head {
+    font-size: 24px;
+  }
+
+  .unorder {
+    max-width: 85vw;
+  }
+
+  .search-container {
+    width: 80vw;
+  }
+}
+
+/* Medium devices (small laptops, 900px - 1199px) */
+@media (min-width: 900px) and (max-width: 1199px) {
+  .head {
+    font-size: 28px;
+  }
+
+  .unorder {
+    max-width: 80vw;
+  }
+
+  .search-container {
+    width: 70vw;
+  }
+}
+
+/* Large devices (desktops, ≥1200px) */
+@media (min-width: 1200px) {
+  .head {
+    font-size: 30px;
+  }
+
+  .unorder {
+    max-width: 75vw;
+  }
+
+  .search-container {
+    width: 60vw;
+  }
+}

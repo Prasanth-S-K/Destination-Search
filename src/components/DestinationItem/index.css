@@ -1,0 +1,53 @@
+@media (max-width: 599px) {
+  .list {
+    width: 90vw;
+    height: auto;
+    margin: 10px;
+    list-style-type: none;
+  }
+
+  .image {
+    height: auto;
+    padding-bottom: 8px;
+  }
+}
+
+@media (min-width: 600px) and (max-width: 899px) {
+  .list {
+    width: 70vw;
+    height: auto;
+    margin: 12px;
+    list-style-type: none;
+  }
+
+  .image {
+    height: auto;
+    padding-bottom: 8px;
+  }
+}
+
+@media (min-width: 900px) and (max-width: 1199px) {
+  .list {
+    width: 40vw;
+    height: 35vh;
+    margin: 15px;
+    list-style-type: none;
+  }
+
+  .image {
+    height: 70%;
+  }
+}
+
+@media (min-width: 1200px) {
+  .list {
+    width: 30vw;
+    height: 30vh;
+    margin: 15px;
+    list-style-type: none;
+  }
+
+  .image {
+    height: 75%;
+  }
+}
